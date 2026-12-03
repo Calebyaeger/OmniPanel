@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "omnipanelshortcut",
+  "version": "${version}",
+  "name": "OmniPanel F6 Shortcut",
+  "description": "Press F6 to send /panel to a Paper server running OmniPanel.",
+  "authors": ["Calebyaeger"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.omnipanelshortcut.OmniPanelShortcutClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "fabric-api": "*"
+  }
+}
